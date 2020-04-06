@@ -1,0 +1,1 @@
+retail.filter.function.class
